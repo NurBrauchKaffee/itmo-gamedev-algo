@@ -31,7 +31,7 @@ target_link_libraries(threshold_benchmark PRIVATE quicksort)
 target_compile_options(
   threshold_benchmark
   PRIVATE
-    -O2
+    -O3
     -DNDEBUG
     -Wall
     -Wextra

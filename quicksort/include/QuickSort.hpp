@@ -8,7 +8,7 @@ namespace quicksort {
 
 namespace detail {
 
-inline constexpr std::ptrdiff_t kInsertionSortThreshold = 32;
+inline constexpr std::ptrdiff_t kInsertionSortThreshold = 14;
 
 template <typename T>
 void Swap(T& a, T& b) {

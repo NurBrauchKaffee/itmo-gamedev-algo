@@ -1,0 +1,16 @@
+QuickSort benchmark environment
+================================
+
+OS: Linux 6.18.65-1-cachyos-lts x86_64
+CPU: AMD Ryzen 7 5700X 8-Core Processor, 16 logical CPUs (2 threads/core)
+Compiler: clang version 23.1.5
+C++ standard: C++20
+Benchmark compile flags: -O3 -DNDEBUG -Wall -Wextra -Wpedantic
+CMake build type for the recorded run: Release
+
+Measurement:
+- Clock: std::chrono::steady_clock
+- Reported unit in raw CSV: nanoseconds per sort
+- Graph unit: microseconds
+- Raw data: measurements.csv, threshold_scan.csv
+- Aggregated medians: summary.csv, threshold_summary.csv, threshold_totals.csv

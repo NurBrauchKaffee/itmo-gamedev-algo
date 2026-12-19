@@ -268,7 +268,7 @@ TEST(QuickSortTest, EmptySubrangeInMiddleChangesNothing) {
 }
 
 TEST(QuickSortTest, SizesAroundThresholdAreSorted) {
-  for (int size : {23, 24, 25, 26, 27, 31, 32, 33}) {
+  for (int size : {13, 14, 15, 16, 18, 23, 24, 31, 32, 33}) {
     SCOPED_TRACE(size);
     std::vector<int> values(static_cast<std::size_t>(size));
     for (int i = 0; i < size; ++i) {

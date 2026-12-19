@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="640.0" y="38.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">QuickSort и Insertion Sort: случайные int</text>
+<text x="640.0" y="65.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#4b5563" font-weight="400">Медиана по 5 наборам × 11 повторов; только время сортировки; Release, -O3</text>
+<rect x="294.2" y="110" width="17.2" height="520" fill="#f59e0b" fill-opacity="0.18"/>
+<line x1="105" y1="630.0" x2="965" y2="630.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="91.0" y="635.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" fill="#4b5563" font-weight="400">0</text>
+<line x1="105" y1="500.0" x2="965" y2="500.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="91.0" y="505.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" fill="#4b5563" font-weight="400">0.5</text>
+<line x1="105" y1="370.0" x2="965" y2="370.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="91.0" y="375.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" fill="#4b5563" font-weight="400">1</text>
+<line x1="105" y1="240.0" x2="965" y2="240.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="91.0" y="245.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" fill="#4b5563" font-weight="400">1.5</text>
+<line x1="105" y1="110.0" x2="965" y2="110.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="91.0" y="115.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" fill="#4b5563" font-weight="400">2</text>
+<line x1="105.0" y1="110" x2="105.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="105.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">0</text>
+<line x1="191.0" y1="110" x2="191.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="191.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">10</text>
+<line x1="277.0" y1="110" x2="277.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="277.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">20</text>
+<line x1="363.0" y1="110" x2="363.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="363.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">30</text>
+<line x1="449.0" y1="110" x2="449.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="449.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">40</text>
+<line x1="535.0" y1="110" x2="535.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="535.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">50</text>
+<line x1="621.0" y1="110" x2="621.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="621.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">60</text>
+<line x1="707.0" y1="110" x2="707.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="707.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">70</text>
+<line x1="793.0" y1="110" x2="793.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="793.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">80</text>
+<line x1="879.0" y1="110" x2="879.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="879.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">90</text>
+<line x1="965.0" y1="110" x2="965.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="965.0" y="655.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#4b5563" font-weight="400">100</text>
+<line x1="105" y1="630" x2="965" y2="630" stroke="#111827" stroke-width="2"/>
+<line x1="105" y1="110" x2="105" y2="630" stroke="#111827" stroke-width="2"/>
+<text x="535.0" y="691.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#1f2937" font-weight="400">Размер массива, элементов</text>
+<text x="25" y="370.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#1f2937" transform="rotate(-90 25 370.0)">Время сортировки, мкс</text>
+<polyline points="139.4,627.9 156.6,626.4 173.8,625.1 191.0,623.5 208.2,621.9 225.4,619.9 242.6,618.0 259.8,615.7 277.0,614.1 294.2,612.1 311.4,610.2 345.8,606.3 380.2,601.1 414.6,598.0 449.0,592.8 483.4,588.9 517.8,585.3 552.2,579.0 586.6,577.7 621.0,570.7 655.4,565.5 724.2,557.7 793.0,547.1 861.8,533.8 930.6,520.8 965.0,513.8" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+<circle cx="139.4" cy="627.9" r="3.5" fill="#2563eb"/>
+<circle cx="156.6" cy="626.4" r="3.5" fill="#2563eb"/>
+<circle cx="173.8" cy="625.1" r="3.5" fill="#2563eb"/>
+<circle cx="191.0" cy="623.5" r="3.5" fill="#2563eb"/>
+<circle cx="208.2" cy="621.9" r="3.5" fill="#2563eb"/>
+<circle cx="225.4" cy="619.9" r="3.5" fill="#2563eb"/>
+<circle cx="242.6" cy="618.0" r="3.5" fill="#2563eb"/>
+<circle cx="259.8" cy="615.7" r="3.5" fill="#2563eb"/>
+<circle cx="277.0" cy="614.1" r="3.5" fill="#2563eb"/>
+<circle cx="294.2" cy="612.1" r="3.5" fill="#2563eb"/>
+<circle cx="311.4" cy="610.2" r="3.5" fill="#2563eb"/>
+<circle cx="345.8" cy="606.3" r="3.5" fill="#2563eb"/>
+<circle cx="380.2" cy="601.1" r="3.5" fill="#2563eb"/>
+<circle cx="414.6" cy="598.0" r="3.5" fill="#2563eb"/>
+<circle cx="449.0" cy="592.8" r="3.5" fill="#2563eb"/>
+<circle cx="483.4" cy="588.9" r="3.5" fill="#2563eb"/>
+<circle cx="517.8" cy="585.3" r="3.5" fill="#2563eb"/>
+<circle cx="552.2" cy="579.0" r="3.5" fill="#2563eb"/>
+<circle cx="586.6" cy="577.7" r="3.5" fill="#2563eb"/>
+<circle cx="621.0" cy="570.7" r="3.5" fill="#2563eb"/>
+<circle cx="655.4" cy="565.5" r="3.5" fill="#2563eb"/>
+<circle cx="724.2" cy="557.7" r="3.5" fill="#2563eb"/>
+<circle cx="793.0" cy="547.1" r="3.5" fill="#2563eb"/>
+<circle cx="861.8" cy="533.8" r="3.5" fill="#2563eb"/>
+<circle cx="930.6" cy="520.8" r="3.5" fill="#2563eb"/>
+<circle cx="965.0" cy="513.8" r="3.5" fill="#2563eb"/>
+<polyline points="139.4,629.5 156.6,628.4 173.8,627.4 191.0,626.6 208.2,625.3 225.4,622.2 242.6,621.4 259.8,617.5 277.0,615.4 294.2,612.3 311.4,609.5 345.8,605.6 380.2,598.3 414.6,586.6 449.0,576.7 483.4,560.6 517.8,553.0 552.2,538.7 586.6,511.2 621.0,503.4 655.4,484.1 724.2,443.3 793.0,401.7 861.8,363.5 930.6,295.6 965.0,269.4" fill="none" stroke="#dc2626" stroke-width="2.6"/>
+<circle cx="139.4" cy="629.5" r="3.5" fill="#dc2626"/>
+<circle cx="156.6" cy="628.4" r="3.5" fill="#dc2626"/>
+<circle cx="173.8" cy="627.4" r="3.5" fill="#dc2626"/>
+<circle cx="191.0" cy="626.6" r="3.5" fill="#dc2626"/>
+<circle cx="208.2" cy="625.3" r="3.5" fill="#dc2626"/>
+<circle cx="225.4" cy="622.2" r="3.5" fill="#dc2626"/>
+<circle cx="242.6" cy="621.4" r="3.5" fill="#dc2626"/>
+<circle cx="259.8" cy="617.5" r="3.5" fill="#dc2626"/>
+<circle cx="277.0" cy="615.4" r="3.5" fill="#dc2626"/>
+<circle cx="294.2" cy="612.3" r="3.5" fill="#dc2626"/>
+<circle cx="311.4" cy="609.5" r="3.5" fill="#dc2626"/>
+<circle cx="345.8" cy="605.6" r="3.5" fill="#dc2626"/>
+<circle cx="380.2" cy="598.3" r="3.5" fill="#dc2626"/>
+<circle cx="414.6" cy="586.6" r="3.5" fill="#dc2626"/>
+<circle cx="449.0" cy="576.7" r="3.5" fill="#dc2626"/>
+<circle cx="483.4" cy="560.6" r="3.5" fill="#dc2626"/>
+<circle cx="517.8" cy="553.0" r="3.5" fill="#dc2626"/>
+<circle cx="552.2" cy="538.7" r="3.5" fill="#dc2626"/>
+<circle cx="586.6" cy="511.2" r="3.5" fill="#dc2626"/>
+<circle cx="621.0" cy="503.4" r="3.5" fill="#dc2626"/>
+<circle cx="655.4" cy="484.1" r="3.5" fill="#dc2626"/>
+<circle cx="724.2" cy="443.3" r="3.5" fill="#dc2626"/>
+<circle cx="793.0" cy="401.7" r="3.5" fill="#dc2626"/>
+<circle cx="861.8" cy="363.5" r="3.5" fill="#dc2626"/>
+<circle cx="930.6" cy="295.6" r="3.5" fill="#dc2626"/>
+<circle cx="965.0" cy="269.4" r="3.5" fill="#dc2626"/>
+<line x1="225.4" y1="110" x2="225.4" y2="630" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="225.4" y="98.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#5b21b6" font-weight="700">Порог гибрида = 14</text>
+<text x="302.8" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#92400e" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="4">Зона пересечения: 22–24</text>
+<rect x="981" y="122" width="270" height="96" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<line x1="993" y1="140" x2="1027" y2="140" stroke="#2563eb" stroke-width="3"/>
+<text x="1038.0" y="145.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">QuickSort (медиана трёх)</text>
+<line x1="993" y1="170" x2="1027" y2="170" stroke="#dc2626" stroke-width="3"/>
+<text x="1038.0" y="175.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">Insertion Sort</text>
+<line x1="993" y1="200" x2="1027" y2="200" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="1038.0" y="205.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1f2937" font-weight="400">Порог = 14</text>
+<text x="117.0" y="712.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="start" fill="#6b7280" font-weight="400">Точки — измеренные медианы; линии только соединяют соседние размеры, без сглаживания.</text>
+</svg>
