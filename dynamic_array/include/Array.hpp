@@ -103,10 +103,8 @@ class Array final {
   ~Array() { DestroyAndFree(); }
 
   Array& operator=(const Array& other) {
-    if (this != &other) {
       Array copy(other);
       Swap(copy);
-    }
     return *this;
   }
 
